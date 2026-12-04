@@ -310,6 +310,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [DMARC Analyzer](https://github.com/dmarc-analyzer-net/DmarcAnalyzerApp) -  Self-hosted DMARC aggregate report monitoring with per-client dashboards and multi-tenant separation; also ingests MTA-STS and TLS-RPT reports  - `Apache License version 2.0`, `C#`
 - [dmarc-rua](https://github.com/domaincanary/dmarc-rua) - Parses DMARC aggregate reports from XML, .xml.gz and .zip and extracts them from report email. Runs on Deno, Node.js, Bun and Cloudflare Email Workers - `MIT`, `TypeScript`
 - [dmarc-report-reader](https://github.com/jaimepaslart/dmarc-report-reader) - Zero-dependency parser for DMARC aggregate reports (.xml, .xml.gz, .zip) that summarises sending sources with SPF/DKIM alignment and p=reject readiness. Runs in the browser and Node.js - `MIT`, `TypeScript`
+- [dmarc-report-parser](https://github.com/siw919/dmarc-report-parser) - Standard-library-only CLI that summarizes DMARC aggregate reports (.xml, .gz, .zip or folders) per domain and sending IP, failing senders first, with text/JSON/CSV output and --fail-under for CI - `MIT`, `Python`
 
 ### Privacy
 
