@@ -247,6 +247,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Emailens Engine](https://github.com/emailens/engine) - Lint HTML emails against 250+ CSS properties across 15 email clients: compatibility scoring, dark mode simulation, accessibility and spam checks - `MIT`, `Typescript`
 - [EMAIL.md](https://github.com/kingadow/email-design-md) - A free design system for email that AI can follow, with a Figma checklist, Claude skills and a full demo brand - `MIT`, `Markdown`
 - [Email provider settings](https://github.com/Emails-help/email-providers) - Open dataset of IMAP, POP3 and SMTP settings for 31 email providers, every value cited to the provider's own documentation and dated, with settings the provider never states marked as undocumented - `CC BY 4.0`, `JSON`
+- [css-inline](https://github.com/Stranger6667/css-inline) - Inlines CSS from `<style>` and `<link>` tags into HTML `style` attributes, with Python, Node.js, Ruby, PHP, Java and C packages - `MIT`, `Rust`
 
 ## Editing
 
