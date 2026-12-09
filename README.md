@@ -171,10 +171,11 @@ A curated list of resources on Email tools, server, framework, technology...
 - [validate-email](https://github.com/centminmod/validate-emails) -  Self-hosted email verification script to clean up bad invalid email address lists. Supports various commercial email verification provider APIs all in one script - `PHP`
 - [Selfsend - email-sanitizer-api](https://github.com/SelfSend/email-sanitizer-api) - A high-performance and secure REST/GraphQL API built with Rust, MongoDB & Redis for cleaning email subscriber lists. Maintains sender reputation by validating, deduplicating, and pruning inactive emails.  - `MIT`, `Rust`
 - [BounceLens go-email-check](https://github.com/bouncelens/go-email-check) - A Go library and Docker image that checks email addresses for bad format, dead domains, typos and disposable domains. No SMTP connection. - `MIT`, `Go`
+- [EmailCheck Diagnose](https://github.com/binbin7418-dotcom/emailcheck-diagnose) - Free local email list health check: syntax, domain typo suggestions, disposable-domain and role-account detection, MX lookup. Includes a stdio MCP server (check_email / check_emails). - `MIT`, `Python`
 
 ### Reputation
 
-- [Google Postmaster Datas](https://github.com/Mindbaz/python-gpostmaster-domains-datas) - Downloads and flattends datas from Google Postmaster Tools (GPT)
+- [Google Postmaster Data](https://github.com/Mindbaz/python-gpostmaster-domains-datas) - Downloads and flattens datas from Google Postmaster Tools (GPT)
 - [Python Hetrixtools Blacklist](https://github.com/Mindbaz/python-hetrixtools-blacklist) - Tool to retrieve @hetrixtools data from their API and store them in flat file or in a database
 
 ## Email Platform
