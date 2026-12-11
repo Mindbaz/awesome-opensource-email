@@ -123,6 +123,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Mox](https://github.com/mjl-/mox) -  modern full-featured open source secure mail server for low-maintenance self-hosted email - `MIT`, `Go`
 - [Stalwart](https://github.com/stalwartlabs/mail-server) -  Secure & Modern All-in-One Mail Server (IMAP, JMAP, POP3, SMTP) - `GNU AGPLv3` & `Stalwart Enterprise License 1.0 (SELv1) Agreement`, `Rust`
 - [Forward Email](https://github.com/forwardemail/forwardemail.net) - All-in-one 100% open-source mail server alternative to Gmail/Mailchimp/Sendgrid (IMAP, POP3, SMTP, CalDAV) - `BUSL-1.1` & `MPL-2.0`, `JavaScript`
+- [flaremail](https://github.com/sakibhasandev/flaremail) - Email for your own domains that runs entirely in your own Cloudflare account, with a web inbox, IMAP, POP3 and SMTP for mail apps through a small proxy, and an HTTP API - `MIT`, `TypeScript`
 
 ### SPAM Filtering
 
