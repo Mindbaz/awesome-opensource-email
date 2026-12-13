@@ -92,6 +92,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Opentrashmail](https://github.com/HaschekSolutions/opentrashmail) - Selfhosted trashmail solution - Receive Emails via Web UI, JSON API and RSS feed
 - [TestMSG](https://github.com/yaroslaff/testmsg) - Generate RFC-compliant e-mail messages for sending over SMTP. DKIM signed (optionally). - `MIT`, `Python`
 - [inbox-otp](https://github.com/stavares843/inbox-otp) - Waits for the email an end-to-end test triggered in Mailpit, MailHog or an IMAP mailbox and returns the one-time code or link from it, with a Playwright fixture and Cypress commands - `MIT`, `TypeScript`
+- [MailPreflight](https://github.com/dijkstralabsact/mailpreflight) - Client-side HTML email preflight linter (117 caniemail rules, exact UTF-8 Gmail 102KB clip-line finder), MSO-safe Gmail minifier, Outlook VML button generator, 3-engine dark-mode simulator, and local MCP server. - `MIT`, `TypeScript`
 
 ### IMAP/POP Server
 
