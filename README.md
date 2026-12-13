@@ -173,6 +173,8 @@ A curated list of resources on Email tools, server, framework, technology...
 - [BounceLens go-email-check](https://github.com/bouncelens/go-email-check) - A Go library and Docker image that checks email addresses for bad format, dead domains, typos and disposable domains. No SMTP connection. - `MIT`, `Go`
 - [email-check-lite](https://github.com/tidybytetools/email-check-lite) - A Python command-line tool that checks a list of email addresses: address shape, MX records, disposable domains, role addresses and domain typos, with a suggested fix. No SMTP connection. - `MIT`, `Python`
 
+- [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import - `MIT`, `Nodejs`
+
 ### Reputation
 
 - [Google Postmaster Datas](https://github.com/Mindbaz/python-gpostmaster-domains-datas) - Downloads and flattends datas from Google Postmaster Tools (GPT)
