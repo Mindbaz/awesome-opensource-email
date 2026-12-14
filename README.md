@@ -172,6 +172,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Selfsend - email-sanitizer-api](https://github.com/SelfSend/email-sanitizer-api) - A high-performance and secure REST/GraphQL API built with Rust, MongoDB & Redis for cleaning email subscriber lists. Maintains sender reputation by validating, deduplicating, and pruning inactive emails.  - `MIT`, `Rust`
 - [BounceLens go-email-check](https://github.com/bouncelens/go-email-check) - A Go library and Docker image that checks email addresses for bad format, dead domains, typos and disposable domains. No SMTP connection. - `MIT`, `Go`
 - [email-check-lite](https://github.com/tidybytetools/email-check-lite) - A Python command-line tool that checks a list of email addresses: address shape, MX records, disposable domains, role addresses and domain typos, with a suggested fix. No SMTP connection. - `MIT`, `Python`
+- [B2B Deliverability & GEO Workflows](https://github.com/yannabadie/apify-b2b-deliverability-geo-workflows) - MIT-licensed Python CLI, n8n/Make workflows, and MCP config for bulk B2B email deliverability, SPF/DMARC/DKIM, and enterprise anti-spam gateway checks (Sophos, Mimecast, Proofpoint, Defender, Mailinblack) backed by an Apify actor (free tier + pay-per-event). - `MIT`, `Python`
 
 ### Reputation
 
