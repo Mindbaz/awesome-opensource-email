@@ -237,6 +237,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Anymail](https://github.com/anymail/django-anymail/) - Django email backends and webhooks for multiple ESP - `BSD 3-Clause`, `Python`
 - [Swoosh](https://github.com/swoosh/swoosh) -  Compose, deliver and test your emails easily in Elixir - `MIT`, `Elixir`
 - [rfc5322](https://github.com/AH64-dll/rfc5322) - Strict RFC 5322 email-address parser for Python, full ABNF grammar, strict + permissive modes - `MIT`, `Python`
+- [quota-mail](https://github.com/berenger27/quota-mail) - Transactional email router across free provider quotas (Brevo, Resend, Mailjet) with automatic failover and a critical-mail reserve - `MIT`, `JavaScript`
 
 ### Other
 
