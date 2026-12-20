@@ -283,6 +283,7 @@ A curated list of resources on Email tools, server, framework, technology...
 
 ### CLI
 - [Himalaya](https://github.com/soywod/himalaya) - CLI to manager email - `MIT`, `Rust`
+- [newsletter-brief](https://github.com/Berlena/newsletter-brief) - Turns a crowded newsletter inbox into one daily email brief, with link checks and any OpenAI-compatible model - `MIT`, `Python`
 
 ## Security
 
