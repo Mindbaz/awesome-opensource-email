@@ -172,11 +172,13 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Selfsend - email-sanitizer-api](https://github.com/SelfSend/email-sanitizer-api) - A high-performance and secure REST/GraphQL API built with Rust, MongoDB & Redis for cleaning email subscriber lists. Maintains sender reputation by validating, deduplicating, and pruning inactive emails.  - `MIT`, `Rust`
 - [BounceLens go-email-check](https://github.com/bouncelens/go-email-check) - A Go library and Docker image that checks email addresses for bad format, dead domains, typos and disposable domains. No SMTP connection. - `MIT`, `Go`
 - [email-check-lite](https://github.com/tidybytetools/email-check-lite) - A Python command-line tool that checks a list of email addresses: address shape, MX records, disposable domains, role addresses and domain typos, with a suggested fix. No SMTP connection. - `MIT`, `Python`
+- [Disposable Email Domains Database](https://github.com/PabloCirre/disposable-email-domains-database) - Nightly-audited MIT database of 196,600+ disposable and burner email domains aggregated from 8 OSINT feeds with ISP allowlist guardrails.
 
 ### Reputation
 
 - [Google Postmaster Datas](https://github.com/Mindbaz/python-gpostmaster-domains-datas) - Downloads and flattends datas from Google Postmaster Tools (GPT)
 - [Python Hetrixtools Blacklist](https://github.com/Mindbaz/python-hetrixtools-blacklist) - Tool to retrieve @hetrixtools data from their API and store them in flat file or in a database
+- [mailauth](https://github.com/PabloCirre/mailauth) - Zero-dependency Go CLI and library auditing domain SPF (10-lookup limit), DMARC, DKIM selectors, RFC 8461 MTA-STS, TLS-RPT, BIMI, DNSBL reputation, and RFC 9580 OpenPGP WKD. - `MIT`, `go`
 
 ## Email Platform
 
