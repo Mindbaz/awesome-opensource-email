@@ -283,6 +283,7 @@ A curated list of resources on Email tools, server, framework, technology...
 
 ### CLI
 - [Himalaya](https://github.com/soywod/himalaya) - CLI to manager email - `MIT`, `Rust`
+- [NeoPine](https://github.com/tenox7/neopine) - Terminal email client that looks and works like Pine and Alpine - `Apache-2.0`, `Go`
 
 ## Security
 
