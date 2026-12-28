@@ -300,6 +300,8 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Postmaster of Puppets](https://github.com/randyesperben/postmaster-of-puppets) - Checks a domain's MX, SPF, DKIM and DMARC records over DNS-over-HTTPS and says whether anyone can send email as it, with the records that fix it. Runs in the browser or Node. - `MIT`, `TypeScript`
 
 
+- [spf-lookup-counter](https://github.com/qordjr2037-ctrl/spf-lookup-counter) - Go CLI, GitHub Action, and browser checker that counts nested SPF DNS lookups against the RFC 7208 limit of 10 and audits DMARC/DKIM alignment. - `MIT`, `Go`
+
 ### DMARC
 
 - [parsedmarc](https://github.com/domainaware/parsedmarc) -  A Python package and CLI for parsing aggregate and forensic DMARC reports  - `Apache License version 2.0`, `Python`
