@@ -134,6 +134,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [Spamassassin](https://spamassassin.apache.org/) - Open Source anti-spam platform - `Apache License Version 2.0`, `Perl`, `C`
 - [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmox-mail-gateway/overview) - Full-featured, open-source mail proxy and protects your mail server from spam, viruses, trojans, and phishing emails - `GNU AGPLv3`
 - [Spammish](https://github.com/nickfrench-gtm/spammish) - Local-first Gmail filtering that uses deterministic evidence scoring to move unwanted email into a recoverable Abyss label - `MIT`, `JavaScript`
+- [NRD Lookup Table](https://domainkits.com/download/nrd-lookup-table) - Offline check for newly registered sender and link domains, updated hourly. ([Source code](https://github.com/domainkits/nrd-lookup-table)) - `CC BY 4.0`, `Python`, `Go`
 
 ### Inbox API
 
