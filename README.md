@@ -313,6 +313,7 @@ A curated list of resources on Email tools, server, framework, technology...
 - [dmarc-rua](https://github.com/domaincanary/dmarc-rua) - Parses DMARC aggregate reports from XML, .xml.gz and .zip and extracts them from report email. Runs on Deno, Node.js, Bun and Cloudflare Email Workers - `MIT`, `TypeScript`
 - [dmarc-report-reader](https://github.com/jaimepaslart/dmarc-report-reader) - Zero-dependency parser for DMARC aggregate reports (.xml, .xml.gz, .zip) that summarises sending sources with SPF/DKIM alignment and p=reject readiness. Runs in the browser and Node.js - `MIT`, `TypeScript`
 - [dmarcpulse-cli](https://github.com/karimdjermoun-svg/dmarcpulse-cli) - CLI, GitHub Action, and MCP server for auditing DMARC, SPF, DKIM, BIMI, and MTA-STS DNS records in CI/CD - `MIT`, `JavaScript`
+- [Sumlator Security Audit](https://github.com/sumlator/sumlator-security-audit) - CLI, GitHub Action, and 20-tool remote MCP server (sumlator.com) for passive DMARC, SPF, DNSSEC, TLS, and HTTP security header auditing with SARIF 2.1.0 CI output - `MIT`, `JavaScript`
 
 ### Privacy
 
